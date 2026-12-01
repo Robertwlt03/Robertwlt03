@@ -6,7 +6,7 @@
 
 ## <img src="assets/icons/about.svg" height="33" align="absmiddle" alt="">About
 
-Junior developer at&nbsp; <a href="https://www.pccaddie.de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pc-caddie-dark.svg"><img alt="PC CADDIE" src="assets/pc-caddie-light.svg" height="40" align="absmiddle"></picture></a>
+Junior developer at&nbsp; <a href="https://www.pccaddie.de"><img alt="PC CADDIE" src="assets/pc-caddie.svg" height="22" align="absmiddle"></a>
 
 There I work on the software that golf clubs run their day on. I studied computer science in a dual study program,
 switching between lectures and real projects at the company, and have been working there full-time since April 2026.
