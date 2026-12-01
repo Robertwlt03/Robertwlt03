@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300"
+  viewBox="0 0 1280 300" role="img" data-theme="claude"
+  aria-label="Robertwlt03 – Working notes. How Claude works in Robertwlt03">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#FAF9F5"/><stop offset="1" stop-color="#F0EEE6"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%">
+  <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#C46849" flood-opacity=".28"/>
+</filter></defs>
+<rect width="1280" height="300" rx="32" fill="url(#bg)"/>
+<circle cx="1180" cy="30" r="200" fill="#D97757" fill-opacity=".10"/>
+<circle cx="80" cy="300" r="160" fill="#C46849" fill-opacity=".06"/>
+<g filter="url(#sh)"><defs><linearGradient id="tile-clay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D97757"/><stop offset="1" stop-color="#D8653F"/></linearGradient></defs><rect x="96" y="66" width="168" height="168" rx="37.8" fill="url(#tile-clay)"/><g transform="translate(133.0 103.0) scale(3.9200)" fill="none" stroke="#FAF9F5" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7l5 5-5 5"/><path d="M12.5 17h6.5"/></g></g>
+<text x="320" y="112" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="start" font-size="22" font-weight="600" fill="#A85536">Robertwlt03 · Documentation</text>
+<text x="320" y="176" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="start" font-size="60" font-weight="700" fill="#141413">Working notes</text>
+<text x="320" y="224" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" text-anchor="start" font-size="28" font-weight="400" fill="#3D3D3A">How Claude works in Robertwlt03</text>
+</svg>

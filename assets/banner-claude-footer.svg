@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120" role="img" aria-label="Robertwlt03, built with Claude Code">
+<defs><linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FAF9F5"/><stop offset="1" stop-color="#F0EEE6"/></linearGradient></defs>
+<rect width="480" height="120" rx="24" fill="url(#fbg)"/>
+<defs><linearGradient id="tile-clay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D97757"/><stop offset="1" stop-color="#D8653F"/></linearGradient></defs><rect x="36" y="24" width="72" height="72" rx="16.2" fill="url(#tile-clay)"/><g transform="translate(51.8 39.8) scale(1.6800)" fill="none" stroke="#FAF9F5" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7l5 5-5 5"/><path d="M12.5 17h6.5"/></g>
+<text x="130" y="58" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#141413" text-anchor="start">Robertwlt03</text>
+<text x="130" y="86" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#3D3D3A" text-anchor="start">Built with Claude Code</text>
+</svg>

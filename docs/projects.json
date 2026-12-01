@@ -1,0 +1,26 @@
+{
+  "apps": [
+    {"name": "storage-manager", "glyph": "ring", "languages": ["Swift"], "status": "v0.1.0",
+     "text": "See at a glance where the storage on your Mac goes."},
+    {"name": "nexo-bot", "glyph": "discord", "languages": ["TypeScript"], "status": "v0.1.0",
+     "text": "A Discord bot for moderation, levels and giveaways, set up in the browser."},
+    {"name": "claude-skills", "glyph": "skills", "languages": ["Markdown", "JavaScript"], "status": "v0.1.0",
+     "text": "Skills for Claude, built one at a time."}
+  ],
+  "libraries": [
+    {"name": "check-pipeline", "glyph": "checks", "languages": ["Python"], "status": "v0.1.0",
+     "text": "Every check of a project in one command."},
+    {"name": "markdown-graphics", "glyph": "banner", "languages": ["Python"], "status": "v0.1.0",
+     "text": "Banners, icons and pictures for Markdown."},
+    {"name": "console-look", "glyph": "console", "languages": ["Python", "Swift"], "status": "v0.1.0",
+     "text": "One look for terminal output."},
+    {"name": "swift-app-bundler", "glyph": "bundle", "languages": ["Python"], "status": "v0.1.0",
+     "text": "From a Swift package to a signed Mac app."},
+    {"name": "swiftui-sunburst", "glyph": "rings", "languages": ["Swift"], "status": "v0.1.0",
+     "text": "A tree as rings, for SwiftUI on macOS and iOS."},
+    {"name": "file-tree-kit", "glyph": "file tree", "languages": ["Swift"], "status": "v0.1.0",
+     "text": "Walk a file tree fast and find duplicates."},
+    {"name": "index-store-reader", "glyph": "index", "languages": ["Python"], "status": "v0.1.0",
+     "text": "Reads the Swift compiler's index from Python."}
+  ]
+}

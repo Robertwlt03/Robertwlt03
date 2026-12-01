@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="78" viewBox="0 0 440 78" role="img" aria-label="swiftui-sunburst: A tree as rings, for SwiftUI on macOS and iOS. Built with Swift; v0.1.0.">
+<g transform="translate(0 0)">
+<rect x=".5" y=".5" width="417" height="77" rx="10" fill="none" stroke="#D2D2D7"/>
+<text x="70" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1D1D1F" text-anchor="start" xml:space="preserve">swiftui-sunburst</text>
+<rect x="18" y="18" width="36" height="36" rx="9" fill="#E8EEFB"/><g transform="translate(25.2 25.2) scale(0.9)" fill="none" stroke="#1F52DB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.6"/><path d="M12.81 5.55A6.5 6.5 0 0 1 16.45 16.74M14.39 18.04A6.5 6.5 0 0 1 6.12 14.77M5.51 12.41A6.5 6.5 0 0 1 10.38 5.70M13.25 2.08A10 10 0 0 1 21.98 11.37M15.68 21.30A10 10 0 0 1 7.18 20.76"/></g>
+<text x="70" y="58" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6E73" text-anchor="start" xml:space="preserve">A tree as rings, for SwiftUI on macOS and iOS.</text>
+<rect x="344.5" y="18" width="55.5" height="22" rx="11" fill="#E8EEFB"/>
+<text x="372.24" y="33.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F52DB" text-anchor="middle" xml:space="preserve">v0.1.0</text>
+<circle cx="291.4" cy="28.5" r="5" fill="#F05138"/>
+<text x="300.355" y="33" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6E6E73" text-anchor="start" textLength="30.1" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Swift</text>
+</g>
+</svg>
