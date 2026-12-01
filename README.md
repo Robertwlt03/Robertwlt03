@@ -6,7 +6,7 @@
 
 ## <img src="assets/icons/about.svg" height="33" align="absmiddle" alt="">About
 
-Junior developer at&nbsp; <a href="https://www.pccaddie.de"><img alt="PC CADDIE" src="assets/pc-caddie.svg" height="22" align="absmiddle"></a>
+Junior developer at&nbsp; <a href="https://www.pccaddie.de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pc-caddie-dark.svg"><img alt="PC CADDIE" src="assets/pc-caddie-light.svg" height="40" align="absmiddle"></picture></a>
 
 There I work on the software that golf clubs run their day on. I studied computer science in a dual study program,
 switching between lectures and real projects at the company, and have been working there full-time since April 2026.
@@ -54,6 +54,3 @@ libraries, each with its own tests, checks and releases, so they stay easy to pi
 <a href="mailto:robertwalter2003@proton.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pictures/contact-1-dark.svg"><img alt="Mail: robertwalter2003@proton.me" src="assets/pictures/contact-1-light.svg"></picture></a> <a href="https://discord.com/users/566171890339545090"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pictures/contact-2-dark.svg"><img alt="Discord: robert_wlt" src="assets/pictures/contact-2-light.svg"></picture></a> <a href="https://www.instagram.com/robert_wlt03/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pictures/contact-3-dark.svg"><img alt="Instagram: robert_wlt03" src="assets/pictures/contact-3-light.svg"></picture></a>
 <!-- /contact -->
 
-<p align="center">
-  <img src="assets/banner-footer.svg" alt="Robertwlt03, free and open source by Robert Walter" width="480">
-</p>
